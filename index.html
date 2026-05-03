@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎮 Hermes Game Forge</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="sidebar">
+        <h3>🎮 My Games</h3>
+            <div id="game-list">No games yet</div>
+    </div>
+    <div class="main">
+        <div id="start">
+            <h1 class="title">🎮 Hermes Game Forge</h1>
+            <p class="subtitle">Powered by Hermes Agent + Claude Sonnet 4.5</p>
+            <div class="badge">⚡ Subagent Architecture — 3 AI Agents Running in Parallel</div>
+            <textarea id="prompt" placeholder="Describe your game idea..."></textarea>
+            <div class="chips">
+                <div class="chip" data-text="🚀 Space Shooter">🚀 Space Shooter</div>
+                <div class="chip" data-text="🐍 Snake">🐍 Snake</div>
+                <div class="chip" data-text="🏰 Tower Defense">🏰 Tower Defense</div>
+                <div class="chip" data-text="🧩 Memory Game">🧩 Memory Game</div>
+                <div class="chip" data-text="⚔️ RPG Adventure">⚔️ RPG Adventure</div>
+                <div class="chip" data-text="🏓 Ping Pong">🏓 Ping Pong</div>
+                <div class="chip" data-text="🌊 Endless Runner">🌊 Endless Runner</div>
+                <div class="chip" data-text="🎯 Sniper Game">🎯 Sniper Game</div>
+            </div>
+            <button onclick="generateGame()">🎮 Generate</button>
+        </div>
+        <div id="loading">
+            <div class="title">✅ Generating your game...</div>
+            <p id="loading-step">⚡ Ana Agent görevi analiz ediyor...</p>
+        </div>
+        <div id="game">
+            <div class="between flex">
+                <h2>✅ Your Game is Ready!</h2>
+                <div>
+                    <button onclick="fullscreen()">↗ Fullscreen</button>
+                    <button onclick="reset()" class="mt">🔄 New Game</button>
+                </div>
+            </div>
+            <iframe id="game-frame" width="100%" height="600"></iframe>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
