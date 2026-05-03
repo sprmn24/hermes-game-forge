@@ -14,6 +14,15 @@ Built for **NousResearch Creative Hackathon**
 3. Claude Sonnet 4.5 generates complete HTML5 game
 4. Game is instantly playable in the browser
 
+## Models Used
+
+| Model | Role |
+|-------|------|
+| Kimi K2 | Initial architecture & planning |
+| Deepseek Chat | Rapid prototyping |
+| Deepseek R1 | Reasoning & optimization |
+| Claude Sonnet 4.5 | Final game generation |
+
 ## Tech Stack
 
 - Hermes Agent (NousResearch) — AI orchestration
